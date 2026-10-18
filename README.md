@@ -1,6 +1,6 @@
-# CivicPulse AI - Backend (v3, minimal)
+# CivicPulse AI - Backend
 
-Text complaint + GPS in -> heatmap out. No AI scoring and no weather integration (removed).
+Text complaint + GPS in -> heatmap out.
 
 ```bash
 npm install
@@ -9,8 +9,6 @@ npm run dev
 ```
 
 - Scalar API reference: http://localhost:3000/docs
-- Demo map (heatmap + report form): http://localhost:3000/map
-- `SEED_DEMO=true` preloads ~30 demo points.
 
 ## Endpoints
 
@@ -21,4 +19,4 @@ npm run dev
 | `GET /api/reports/:id`, `PATCH /api/reports/:id/status` |                                                                                                                |
 | `GET /api/heatmap`                                      | GeoJSON, or `?format=leaflet` for `[lat,lng,weight]`; unscored reports weigh 0.5 each so the map shows density |
 
-Data persists to `data/reports.json` (swap `src/store/reports.js` for PostgreSQL/PostGIS later).
+Data persists to `data/reports.json`.
