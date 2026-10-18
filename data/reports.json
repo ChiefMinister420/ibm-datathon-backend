@@ -1,0 +1,14 @@
+[
+  {
+    "id": "22655ed9-80da-411c-9ae1-e2e827620de1",
+    "text": "Water logging",
+    "location": { "lat": 14.138117, "lng": 76.424296 },
+    "category": "other",
+    "reporter": null,
+    "status": "open",
+    "scoringStatus": "unscored",
+    "urgency": null,
+    "createdAt": "2026-10-18T15:06:32.258Z",
+    "updatedAt": "2026-10-18T15:06:32.258Z"
+  }
+]
